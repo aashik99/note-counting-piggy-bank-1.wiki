@@ -1,8 +1,38 @@
 # NOTE COUNTING PIGGGY BANK
+## Need Statement
+A company that manufactures piggy bank wishes to make smart piggy bank.
+## Question & Answers
+|NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
+|-|-|-|-|
+|1.|What do you want to do with the piggy bank?|We want a automatic note counting piggy bank.|OBJECTIVE|
+|2.|Where will you keep it?|It will be kept in the office so that it should be safe.|OBJECTIVE|
+|3.|What mode of currency do you want work it with?|Only on notes.|OBJECTIVE|
+|4.|Do you wish to take it with you to places you go?|Yeah,I would like it portable.|OBJECTIVE|
+|5.|What is your budget?|I can settle for a maximum of Rs.2000|CONSTRAINT|
+|6.|What size do you prefer?|A 50cmX30cm box|CONSTRAINT|
+|7.|How much notes do you have to count?|30 notes per insertion will do|CONSTRAINT|
+|8.|Do you want to store money in this?|Yeah,i want to store notes inside this.|FUNCTION|
+|9.|You also want to count all types of notes,right?|I would like the notes to be counted.|FUNCTION|
+|10.|How do you like to display afer counting?|I would like to display the sum of amount.|FUNCTION|
 ## Identifying the objectives
-1. What do you want to do with the piggy bank?
-We want a note counting piggy bank.
-2. Where will you keep it?
-It will be kept in the office so that it should be safe.
-3.What mode of currency do you want work it with?
-Are you going 
+|Sl.No|Objectives|
+|-|-|
+|1.|Machine should be automatic.|
+|2.|Machine should be safe.|
+|3.|Machine should work with notes.|
+|4.|Machine should be portable.|
+## Identifying the constraints
+|Sl.No|Constraints|
+|-|-|
+|1.|Budget is Rs2000|
+|2.|Dimension 50cmX30cm box|
+|3.|Machine should work with 30 notes/insertion.|
+## Establish Functions
+|Sl.No|Functions|
+|-|-|
+|1.|Notes are stored safely|
+|2.|Notes are counted correctly|
+|3.|Display the total amount after counting.|
+## PROBLEM DEFINITION
+A company that manufactures piggy bank wishes to make a smart piggy bank which needs to be safe in which stored money should not be visible.It only counts notes.The affordable amount is Rs2000 and a measurement of 50cmX30cm box.It can store upto 100 notes and can count 30 notes per insertion.It should count and store the notes and should be able to display the total amount after counting.
+

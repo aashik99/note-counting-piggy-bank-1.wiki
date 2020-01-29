@@ -33,6 +33,15 @@ A company that manufactures piggy bank wishes to make smart piggy bank.
 |1.|Notes are stored safely|
 |2.|Notes are counted correctly|
 |3.|Display the total amount after counting.|
+|4.|Hold the note.|
+|5.|/provision of inserting notes.|
+|6.|Detect the note.|
+|7.|Stack the notes.|
+|8.|Display the total amount.|
+|9.|Power Supply.|
+|10.|Converting electrical to mechanical energy.|
+|11.|ON/OFF Indicator|
+|12.|Detect the storing limit if it's filled.|
 ## PROBLEM DEFINITION
 A company that manufactures piggy bank wishes to make a smart piggy bank which needs to be safe in which stored money should not be visible.It only counts notes.The affordable amount is Rs2000 and a measurement of 50cmX30cm box.It can store upto 100 notes and can count 30 notes per insertion.It should count and store the notes and should be able to display the total amount after counting.
 
